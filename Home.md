@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title> animal trading card</title>
+  <title> animal trading card </title>
   <link rel="stylesheet"
       href="styles.css"> 
 </head>
